@@ -1,0 +1,11 @@
+/bittensor/regbot/target/release/deps/sp_application_crypto-c2c6b32dc21758e0.d: /root/.cargo/registry/src/index.crates.io-1949cf8c6b5b557f/sp-application-crypto-33.0.0/src/lib.rs /root/.cargo/registry/src/index.crates.io-1949cf8c6b5b557f/sp-application-crypto-33.0.0/src/ecdsa.rs /root/.cargo/registry/src/index.crates.io-1949cf8c6b5b557f/sp-application-crypto-33.0.0/src/ed25519.rs /root/.cargo/registry/src/index.crates.io-1949cf8c6b5b557f/sp-application-crypto-33.0.0/src/sr25519.rs /root/.cargo/registry/src/index.crates.io-1949cf8c6b5b557f/sp-application-crypto-33.0.0/src/traits.rs
+
+/bittensor/regbot/target/release/deps/libsp_application_crypto-c2c6b32dc21758e0.rlib: /root/.cargo/registry/src/index.crates.io-1949cf8c6b5b557f/sp-application-crypto-33.0.0/src/lib.rs /root/.cargo/registry/src/index.crates.io-1949cf8c6b5b557f/sp-application-crypto-33.0.0/src/ecdsa.rs /root/.cargo/registry/src/index.crates.io-1949cf8c6b5b557f/sp-application-crypto-33.0.0/src/ed25519.rs /root/.cargo/registry/src/index.crates.io-1949cf8c6b5b557f/sp-application-crypto-33.0.0/src/sr25519.rs /root/.cargo/registry/src/index.crates.io-1949cf8c6b5b557f/sp-application-crypto-33.0.0/src/traits.rs
+
+/bittensor/regbot/target/release/deps/libsp_application_crypto-c2c6b32dc21758e0.rmeta: /root/.cargo/registry/src/index.crates.io-1949cf8c6b5b557f/sp-application-crypto-33.0.0/src/lib.rs /root/.cargo/registry/src/index.crates.io-1949cf8c6b5b557f/sp-application-crypto-33.0.0/src/ecdsa.rs /root/.cargo/registry/src/index.crates.io-1949cf8c6b5b557f/sp-application-crypto-33.0.0/src/ed25519.rs /root/.cargo/registry/src/index.crates.io-1949cf8c6b5b557f/sp-application-crypto-33.0.0/src/sr25519.rs /root/.cargo/registry/src/index.crates.io-1949cf8c6b5b557f/sp-application-crypto-33.0.0/src/traits.rs
+
+/root/.cargo/registry/src/index.crates.io-1949cf8c6b5b557f/sp-application-crypto-33.0.0/src/lib.rs:
+/root/.cargo/registry/src/index.crates.io-1949cf8c6b5b557f/sp-application-crypto-33.0.0/src/ecdsa.rs:
+/root/.cargo/registry/src/index.crates.io-1949cf8c6b5b557f/sp-application-crypto-33.0.0/src/ed25519.rs:
+/root/.cargo/registry/src/index.crates.io-1949cf8c6b5b557f/sp-application-crypto-33.0.0/src/sr25519.rs:
+/root/.cargo/registry/src/index.crates.io-1949cf8c6b5b557f/sp-application-crypto-33.0.0/src/traits.rs:

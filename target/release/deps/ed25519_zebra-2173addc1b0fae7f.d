@@ -1,0 +1,12 @@
+/bittensor/regbot/target/release/deps/ed25519_zebra-2173addc1b0fae7f.d: /root/.cargo/registry/src/index.crates.io-1949cf8c6b5b557f/ed25519-zebra-4.1.0/src/lib.rs /root/.cargo/registry/src/index.crates.io-1949cf8c6b5b557f/ed25519-zebra-4.1.0/src/batch.rs /root/.cargo/registry/src/index.crates.io-1949cf8c6b5b557f/ed25519-zebra-4.1.0/src/error.rs /root/.cargo/registry/src/index.crates.io-1949cf8c6b5b557f/ed25519-zebra-4.1.0/src/signing_key.rs /root/.cargo/registry/src/index.crates.io-1949cf8c6b5b557f/ed25519-zebra-4.1.0/src/verification_key.rs /root/.cargo/registry/src/index.crates.io-1949cf8c6b5b557f/ed25519-zebra-4.1.0/src/../README.md
+
+/bittensor/regbot/target/release/deps/libed25519_zebra-2173addc1b0fae7f.rlib: /root/.cargo/registry/src/index.crates.io-1949cf8c6b5b557f/ed25519-zebra-4.1.0/src/lib.rs /root/.cargo/registry/src/index.crates.io-1949cf8c6b5b557f/ed25519-zebra-4.1.0/src/batch.rs /root/.cargo/registry/src/index.crates.io-1949cf8c6b5b557f/ed25519-zebra-4.1.0/src/error.rs /root/.cargo/registry/src/index.crates.io-1949cf8c6b5b557f/ed25519-zebra-4.1.0/src/signing_key.rs /root/.cargo/registry/src/index.crates.io-1949cf8c6b5b557f/ed25519-zebra-4.1.0/src/verification_key.rs /root/.cargo/registry/src/index.crates.io-1949cf8c6b5b557f/ed25519-zebra-4.1.0/src/../README.md
+
+/bittensor/regbot/target/release/deps/libed25519_zebra-2173addc1b0fae7f.rmeta: /root/.cargo/registry/src/index.crates.io-1949cf8c6b5b557f/ed25519-zebra-4.1.0/src/lib.rs /root/.cargo/registry/src/index.crates.io-1949cf8c6b5b557f/ed25519-zebra-4.1.0/src/batch.rs /root/.cargo/registry/src/index.crates.io-1949cf8c6b5b557f/ed25519-zebra-4.1.0/src/error.rs /root/.cargo/registry/src/index.crates.io-1949cf8c6b5b557f/ed25519-zebra-4.1.0/src/signing_key.rs /root/.cargo/registry/src/index.crates.io-1949cf8c6b5b557f/ed25519-zebra-4.1.0/src/verification_key.rs /root/.cargo/registry/src/index.crates.io-1949cf8c6b5b557f/ed25519-zebra-4.1.0/src/../README.md
+
+/root/.cargo/registry/src/index.crates.io-1949cf8c6b5b557f/ed25519-zebra-4.1.0/src/lib.rs:
+/root/.cargo/registry/src/index.crates.io-1949cf8c6b5b557f/ed25519-zebra-4.1.0/src/batch.rs:
+/root/.cargo/registry/src/index.crates.io-1949cf8c6b5b557f/ed25519-zebra-4.1.0/src/error.rs:
+/root/.cargo/registry/src/index.crates.io-1949cf8c6b5b557f/ed25519-zebra-4.1.0/src/signing_key.rs:
+/root/.cargo/registry/src/index.crates.io-1949cf8c6b5b557f/ed25519-zebra-4.1.0/src/verification_key.rs:
+/root/.cargo/registry/src/index.crates.io-1949cf8c6b5b557f/ed25519-zebra-4.1.0/src/../README.md:

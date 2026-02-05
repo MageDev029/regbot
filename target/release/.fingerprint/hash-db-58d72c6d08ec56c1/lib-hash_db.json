@@ -1,0 +1,1 @@
+{"rustc":5470738401306409665,"features":"[\"std\"]","declared_features":"[\"default\", \"std\"]","target":17818357763117050850,"profile":2040997289075261528,"path":10331893754666088288,"deps":[],"local":[{"CheckDepInfo":{"dep_info":"release/.fingerprint/hash-db-58d72c6d08ec56c1/dep-lib-hash_db","checksum":false}}],"rustflags":[],"config":2069994364910194474,"compile_kind":0}
